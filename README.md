@@ -77,3 +77,25 @@ We express our gratitude to Ultralytics YOLOv8 for their valuable contributions 
 
 ### Contact 
 Please don't hesitate to report an issue on this GitHub repository if you require further information or assistance. I would be delighted to provide help and support.
+
+
+### 项目简介（中文）
+
+**IDID_Weather：面向复杂天气环境的无人机输电线路绝缘子检测数据集与评估研究**
+
+本项目研究无人机（UAV）输电线路巡检中的绝缘子缺陷检测问题，重点分析雨、雾、雪等复杂气象条件对深度学习目标检测模型性能的影响。
+
+研究基于 YOLOv8 和 RT-DETR 等目标检测架构，评估模型在正常天气与恶劣天气条件下的检测性能、鲁棒性和跨域泛化能力（Domain Generalization）。
+
+本项目适用于以下研究方向：
+
+- 无人机输电线路巡检（无人机巡检）
+- 电力绝缘子检测（绝缘子缺陷检测）
+- 恶劣天气目标检测（雨、雾、雪）
+- YOLO 目标检测
+- 计算机视觉与深度学习
+- 跨域泛化与模型鲁棒性
+
+**论文：** Weathering the Storm: Evaluating the Generalization of Recent Object Detection Models for UAV Power Line Inspection of Insulators in Challenging Meteorological Conditions.
+
+**DOI:** https://doi.org/10.1007/978-3-032-14964-0_38
