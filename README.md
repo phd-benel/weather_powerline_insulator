@@ -13,9 +13,9 @@ Unmanned aerial vehicles (UAVs) have demonstrated substantial improvements in th
 
 ### IDID_Weather 
 
+The IDID_Weather dataset is based on the publicly available Insulator-Defect Detection Dataset, originally introduced by Zheng et al. (2022 - https://datasetninja.com/insulator-defect-detection ). Building upon this publicly available resource, our work focuses on evaluating object detection models under challenging meteorological conditions. The dataset is extended to include adverse weather scenarios such as rain, fog, and snow, enabling the investigation of weather robustness and domain generalization in UAV-based power line inspection.
+
 Data used for this study can be found here : 
-
-
 
 ![image](https://github.com/phd-benel/weather_powerline_insulator/assets/82882383/dead223b-3855-401d-9ec4-4194cfe24b55) IDID Original : https://universe.roboflow.com/search?q=idid_original&t=metadata
 
