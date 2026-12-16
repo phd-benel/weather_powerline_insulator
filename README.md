@@ -48,7 +48,23 @@ https://app.clear.ml/projects/a0dd7d1674014fb09a00509c8a2a88b7/experiments/970d1
 
 ### Citation
 
-Aitelhaj, R., Benelmostafa, BE., Medromi, H. (2026). Weathering the Storm: Evaluating the Generalization of Recent Object Detection Models for UAV Power Line Inspection of Insulators in Challenging Meteorological Conditions. In: Badir, H., Tabaa, M., Bellatreche, L., Mernik, M., Benatallah, B., Fissoune, R. (eds) New Technologies, Artificial Intelligence and Smart Data. INTIS 2024. Communications in Computer and Information Science, vol 2645. Springer, Cham. https://doi.org/10.1007/978-3-032-14964-0_38
+## Citing
+
+If you use **IDID_Weather** in your research, please cite it:
+
+```bibtex
+@InProceedings{10.1007/978-3-032-14964-0_38,
+  author="Aitelhaj, Rita and Benelmostafa, Badr-Eddine and Medromi, Hicham",
+  editor="Badir, Hassan and Tabaa, Mohamed and Bellatreche, Ladjel and Mernik, Marjan and Benatallah, Boualem and Fissoune, Rachida",
+  title="Weathering the Storm: Evaluating the Generalization of Recent Object Detection Models for UAV Power Line Inspection of Insulators in Challenging Meteorological Conditions",
+  booktitle="New Technologies, Artificial Intelligence and Smart Data",
+  year="2026",
+  publisher="Springer Nature Switzerland",
+  address="Cham",
+  pages="392--408",
+  isbn="978-3-032-14964-0"
+}
+```
 
 ### License
 
