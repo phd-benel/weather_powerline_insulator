@@ -50,7 +50,6 @@ https://app.clear.ml/projects/a0dd7d1674014fb09a00509c8a2a88b7/experiments/970d1
 
 ### Citation
 
-## Citing
 
 If you use **IDID_Weather** in your research, please cite it:
 
