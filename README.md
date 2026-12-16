@@ -96,6 +96,4 @@ Please don't hesitate to report an issue on this GitHub repository if you requir
 - 计算机视觉与深度学习
 - 跨域泛化与模型鲁棒性
 
-**论文：** Weathering the Storm: Evaluating the Generalization of Recent Object Detection Models for UAV Power Line Inspection of Insulators in Challenging Meteorological Conditions.
-
 **DOI:** https://doi.org/10.1007/978-3-032-14964-0_38
