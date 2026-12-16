@@ -1,4 +1,6 @@
-# IDID_Weather
+# IDID_Weather: UAV Power Line Insulator Detection Under Adverse Weather Conditions
+
+**An open-source benchmark for evaluating YOLOv8 and RT-DETR object detection models under rain, fog, and snow conditions for automated power line inspection.**
 
 Hy, Peace be upon you, 
 
